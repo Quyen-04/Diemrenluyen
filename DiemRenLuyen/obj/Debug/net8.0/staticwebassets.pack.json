@@ -1,0 +1,321 @@
+{
+  "Files": [
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\DiemRenLuyen.bundle.scp.css",
+      "PackagePath": "staticwebassets\\DiemRenLuyen.at9kr7x2df.bundle.scp.css"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\favicon.ico",
+      "PackagePath": "staticwebassets\\favicon.ico"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\js\\site.js",
+      "PackagePath": "staticwebassets\\js\\site.js"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\LICENSE",
+      "PackagePath": "staticwebassets\\lib\\bootstrap"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.css.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.min.css.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.css.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-grid.rtl.min.css.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.css.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.min.css.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.css.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-reboot.rtl.min.css.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.css.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.min.css.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.css.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap-utilities.rtl.min.css.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.css.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.css.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\css\\bootstrap.rtl.min.css.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.js.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.bundle.min.js.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.js.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.esm.min.js.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.js.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map",
+      "PackagePath": "staticwebassets\\lib\\bootstrap\\dist\\js\\bootstrap.min.js.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\jquery-validation-unobtrusive\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\LICENSE.txt"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.js"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation-unobtrusive\\jquery.validate.unobtrusive.min.js"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\jquery-validation\\LICENSE.md",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\LICENSE.md"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.js"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\jquery-validation\\dist\\additional-methods.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\additional-methods.min.js"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.js"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\jquery-validation\\dist\\jquery.validate.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery-validation\\dist\\jquery.validate.min.js"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\jquery\\LICENSE.txt",
+      "PackagePath": "staticwebassets\\lib\\jquery\\LICENSE.txt"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\jquery\\dist\\jquery.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.js"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\jquery\\dist\\jquery.min.js",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.js"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\lib\\jquery\\dist\\jquery.min.map",
+      "PackagePath": "staticwebassets\\lib\\jquery\\dist\\jquery.min.map"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\minhchung\\2c773f66f2d548098f14e3589f06cf14_Giving direction_homework.pdf",
+      "PackagePath": "staticwebassets\\minhchung\\2c773f66f2d548098f14e3589f06cf14_Giving direction_homework.pdf"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\minhchung\\37c89de19c684a95b8b8576436e5da78_Screenshot 2023-04-07 083348.png",
+      "PackagePath": "staticwebassets\\minhchung\\37c89de19c684a95b8b8576436e5da78_Screenshot 2023-04-07 083348.png"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\minhchung\\3db606a10af94c048e2bea429b4afcd1_1.-Thong-bao-huong-dan-danh-gia-ren-luyen-hoc-ky-1-nam-hoc-2023-2024.doc",
+      "PackagePath": "staticwebassets\\minhchung\\3db606a10af94c048e2bea429b4afcd1_1.-Thong-bao-huong-dan-danh-gia-ren-luyen-hoc-ky-1-nam-hoc-2023-2024.doc"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\minhchung\\8383ca3ba3804d4fa5216a8dc2a6cf2e_Screenshot 2023-04-22 072228.png",
+      "PackagePath": "staticwebassets\\minhchung\\8383ca3ba3804d4fa5216a8dc2a6cf2e_Screenshot 2023-04-22 072228.png"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\minhchung\\86263509a6d34e55ad36481d9e6146e0_dac_ta.docx",
+      "PackagePath": "staticwebassets\\minhchung\\86263509a6d34e55ad36481d9e6146e0_dac_ta.docx"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\minhchung\\8cbb72cac45a4182977c73f95429b873_MucDinh.drawio (1).png",
+      "PackagePath": "staticwebassets\\minhchung\\8cbb72cac45a4182977c73f95429b873_MucDinh.drawio (1).png"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\minhchung\\a102087fea394e7e99cf1cd81e9542a2_MucDinh.drawio (1).png",
+      "PackagePath": "staticwebassets\\minhchung\\a102087fea394e7e99cf1cd81e9542a2_MucDinh.drawio (1).png"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\minhchung\\c7bb6f1d1d8545f3881f3c0c9f627b77_MucDinh.drawio (1).png",
+      "PackagePath": "staticwebassets\\minhchung\\c7bb6f1d1d8545f3881f3c0c9f627b77_MucDinh.drawio (1).png"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\minhchung\\f8c2e238af8546359b60a8d2c428ba7d_Screenshot 2023-12-10 084530.png",
+      "PackagePath": "staticwebassets\\minhchung\\f8c2e238af8546359b60a8d2c428ba7d_Screenshot 2023-12-10 084530.png"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\phanhoi\\3cd3a209db37e59fc192a2852a5c79d7.jpg",
+      "PackagePath": "staticwebassets\\phanhoi\\3cd3a209db37e59fc192a2852a5c79d7.jpg"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\phanhoi\\Screenshot 2023-05-31 203237.png",
+      "PackagePath": "staticwebassets\\phanhoi\\Screenshot 2023-05-31 203237.png"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\phanhoi\\Screenshot 2023-12-10 084552.png",
+      "PackagePath": "staticwebassets\\phanhoi\\Screenshot 2023-12-10 084552.png"
+    },
+    {
+      "Id": "F:\\Nam_hoc_2024_2025_HKP\\Do_An_1\\DiemRenLuyen\\DiemRenLuyen\\wwwroot\\phanhoi\\Screenshot 2024-03-07 204934.png",
+      "PackagePath": "staticwebassets\\phanhoi\\Screenshot 2024-03-07 204934.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.DiemRenLuyen.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.DiemRenLuyen.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.DiemRenLuyen.props",
+      "PackagePath": "build\\DiemRenLuyen.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.DiemRenLuyen.props",
+      "PackagePath": "buildMultiTargeting\\DiemRenLuyen.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.DiemRenLuyen.props",
+      "PackagePath": "buildTransitive\\DiemRenLuyen.props"
+    }
+  ],
+  "ElementsToRemove": []
+}
